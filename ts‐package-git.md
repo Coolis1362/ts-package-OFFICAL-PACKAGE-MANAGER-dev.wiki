@@ -6,3 +6,7 @@ Expanple:
 ```ts-package
 >> ts-package git
 ```
+
+# ts-package git init
+
+`ts-package git init` Works The Same As `git init`
